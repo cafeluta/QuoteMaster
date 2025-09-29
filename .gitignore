@@ -1,0 +1,7 @@
+*
+
+# Except this files
+!.gitignore
+!README.md
+!get_quote.py
+
